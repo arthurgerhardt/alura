@@ -1,6 +1,9 @@
-# Aula de Python da Alura
-# Primeiros passos em Python, revisando conceitos básicos da linguagem.
-# Preparando para o curso de Análise e Desenvolvimento de Sistemas.
-
-import this # The Zen of Python, by Tim Peters
-print("Olá, Alura!")
+# Praticando programação em Python
+# Condicionais e loops
+# Autenticando usuários
+nome = input("Digite seu nome: ")
+usuario = input("Digite o nome de usuário: ")
+if nome == usuario:
+    print("Bem-vindo, " + nome + "!")
+else:
+    print("Nome de usuário incorreto.")
