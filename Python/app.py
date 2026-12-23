@@ -16,3 +16,6 @@ while True:
         print(f"O número secreto é menor que {chute}")
     else:
         print(f"O número secreto é maior que {chute}")
+
+
+# Fim do jogo

@@ -25,3 +25,5 @@ while (true) {
         console.log('Ops, você errou. O número secreto é maior que ' + chute);
     }
 }
+
+// Fim do jogo
