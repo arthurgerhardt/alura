@@ -1,12 +1,17 @@
+def saudacao(nome):
+    print(f"Olá, {nome}! Seja bem-vindo(a) ao jogo de adivinhação.")
+
+nome = input("Digite seu nome: ")
+saudacao(nome)
+
 print("Numero secreto!")
 numeroSecreto = 42
 while True:
     chute = int(input("Digite um numero: "))
     if chute == numeroSecreto:
-        print("Você acertou!")
+        print(f" {nome}, você acertou!")
+        break
     elif chute > numeroSecreto:
-        print("O número secreto é menor que " + str(chute))
+        print(f"O número secreto é menor que {chute}")
     else:
-        print("O número secreto é maior que " + str(chute))
-    
-    
+        print(f"O número secreto é maior que {chute}")
