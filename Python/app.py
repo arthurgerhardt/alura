@@ -6,7 +6,7 @@ nome = input("Digite seu nome: ")
 saudacao(nome)
 
 print("Numero secreto!")
-numeroSecreto = 42
+numeroSecreto = 5
 while True:
     chute = int(input("Digite um numero: "))
     if chute == numeroSecreto:
