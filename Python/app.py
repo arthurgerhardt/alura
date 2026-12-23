@@ -1,5 +1,6 @@
 def saudacao(nome):
     print(f"Olá, {nome}! Seja bem-vindo(a) ao jogo de adivinhação.")
+    print("Feliz natal para todos!")
 
 nome = input("Digite seu nome: ")
 saudacao(nome)

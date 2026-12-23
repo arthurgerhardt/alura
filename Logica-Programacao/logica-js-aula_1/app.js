@@ -1,4 +1,5 @@
 alert('Boas vindas ao jogo do número secreto');
+alert('Feliz natal para todos!');
 
 let numeroSecreto = 5;
 let nome = prompt('Digite seu nome:');
