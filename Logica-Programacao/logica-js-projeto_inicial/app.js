@@ -1,21 +1,15 @@
-// Praticando programação em JavaScript
-// Condicionais e loops
-// Autenticando usuários
-const readline = require("readline");
+alert("Boas vindas!");
+let nome = "Lua";
+let nomeUsuario = prompt("Digite seu nome de usuário:");
+let idade = 25;
+let numeroVendas = 50;
+let saldoDisponivel = 1000.50;
 
-const rl = readline.createInterface({
-    input: process.stdin,
-    output: process.stdout
-});
-
-rl.question("Digite seu nome: ", (nome) => {
-    rl.question("Digite o nome de usuário: ", (usuario) => {
-        if (nome === usuario) {
-            console.log("Bem-vindo, " + nome + "!");
-        } else {
-            console.log("Nome de usuário incorreto.");
-        }
-
-        rl.close();
-    });
-});
+if (!nomeUsuario || !idade || !numeroVendas || !saldoDisponivel) {
+    alert("Erro, preencha todos os campos corretamente!");
+} else {
+    alert(`Nome: ${nomeUsuario}`);
+    alert(`Idade: ${idade}`);
+    alert(`Número de vendas: ${numeroVendas}`);
+    alert(`Saldo disponível: ${saldoDisponivel}`);
+}
