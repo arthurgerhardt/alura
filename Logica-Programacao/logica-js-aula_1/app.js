@@ -1,6 +1,6 @@
 alert('Boas vindas ao jogo do número secreto');
 
-let numeroSecreto = Math.floor(Math.random() * 10) + 1;
+let numeroSecreto = 5;
 let nome = prompt('Digite seu nome:');
 
 while (true) {
